@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T07:16:27.892885+05:30",
+  "generated_at": "2026-11-30T07:51:08.428543+05:30",
   "sources": {
     "pib": {
-      "date": "2026-11-29",
-      "url": "https://rajeshphy.github.io/pib/2026/11/29/pib-digest.html",
+      "date": "2026-11-30",
+      "url": "https://rajeshphy.github.io/pib/2026/11/30/pib-digest.html",
       "title": "PIB Regional Updates",
       "method": "published_archive",
       "source_file": null,
@@ -11,8 +11,8 @@
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-11-29",
-        "url": "https://rajeshphy.github.io/pib/2026/11/29/pib-digest.html",
+        "date": "2026-11-30",
+        "url": "https://rajeshphy.github.io/pib/2026/11/30/pib-digest.html",
         "title": "PIB Regional Updates",
         "method": "published_archive",
         "source_file": null,
@@ -21,8 +21,8 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-11-28",
-        "url": "https://rajeshphy.github.io/pib/2026/11/28/pib-digest.html",
+        "date": "2026-11-29",
+        "url": "https://rajeshphy.github.io/pib/2026/11/29/pib-digest.html",
         "title": "PIB Regional Updates",
         "method": "published_archive",
         "source_file": null,
@@ -32,18 +32,18 @@
       }
     },
     "dmk": {
-      "date": "2026-11-29",
-      "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/11/29/dumka-brief.html",
-      "title": "Road accidents and weather alerts from Dumka and Jharkhand",
+      "date": "2026-11-30",
+      "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/11/30/dumka-brief.html",
+      "title": "Weather alerts and court updates from Dumka and Jharkhand",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-11-29",
-        "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/11/29/dumka-brief.html",
-        "title": "Road accidents and weather alerts from Dumka and Jharkhand",
+        "date": "2026-11-30",
+        "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/11/30/dumka-brief.html",
+        "title": "Weather alerts and court updates from Dumka and Jharkhand",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
@@ -51,9 +51,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-11-28",
-        "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/11/28/dumka-brief.html",
-        "title": "Court updates, road accidents, and governance from Dumka and Jharkhand",
+        "date": "2026-11-29",
+        "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/11/29/dumka-brief.html",
+        "title": "Daily Dumka and Jharkhand news updates",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
@@ -62,18 +62,18 @@
       }
     },
     "pol": {
-      "date": "2026-11-29",
-      "url": "https://rajeshphy.github.io/political-news/2026/11/29/political-brief.html",
-      "title": "The NDA nears a two-thirds majority to pass the Delimitation Bill, while the INDIA bloc prepares a unified parliamentary opposition against the proposed move",
+      "date": "2026-11-30",
+      "url": "https://rajeshphy.github.io/political-news/2026/11/30/political-brief.html",
+      "title": "Parliament meets today to debate the 132nd Constitution Amendment Bill, as the government seeks a two-thirds majority amidst opposition from the INDIA bloc",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/political-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-11-29",
-        "url": "https://rajeshphy.github.io/political-news/2026/11/29/political-brief.html",
-        "title": "The NDA nears a two-thirds majority to pass the Delimitation Bill, while the INDIA bloc prepares a unified parliamentary opposition against the proposed move",
+        "date": "2026-11-30",
+        "url": "https://rajeshphy.github.io/political-news/2026/11/30/political-brief.html",
+        "title": "Parliament meets today to debate the 132nd Constitution Amendment Bill, as the government seeks a two-thirds majority amidst opposition from the INDIA bloc",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/political-news/",
@@ -81,9 +81,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-11-28",
-        "url": "https://rajeshphy.github.io/political-news/2026/11/28/political-brief.html",
-        "title": "The government readies the Delimitation and Women’s Reservation bills for a special session as political alliances fracture over the proposed 850-seat expansion",
+        "date": "2026-11-29",
+        "url": "https://rajeshphy.github.io/political-news/2026/11/29/political-brief.html",
+        "title": "Government and opposition parties mobilize ahead of a special Parliament session to debate the contentious Delimitation Bill and women's reservation",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/political-news/",
@@ -92,18 +92,18 @@
       }
     },
     "eco": {
-      "date": "2026-11-29",
-      "url": "https://rajeshphy.github.io/economic-news/2026/11/29/economy-brief.html",
-      "title": "Rbi and rates, corporate earnings, and equity markets for India market awareness",
+      "date": "2026-11-30",
+      "url": "https://rajeshphy.github.io/economic-news/2026/11/30/economy-brief.html",
+      "title": "Inflation and macro data, rbi and rates, and banking and credit for India market awareness",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/economic-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-11-29",
-        "url": "https://rajeshphy.github.io/economic-news/2026/11/29/economy-brief.html",
-        "title": "Rbi and rates, corporate earnings, and equity markets for India market awareness",
+        "date": "2026-11-30",
+        "url": "https://rajeshphy.github.io/economic-news/2026/11/30/economy-brief.html",
+        "title": "Inflation and macro data, rbi and rates, and banking and credit for India market awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/economic-news/",
@@ -111,9 +111,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-11-28",
-        "url": "https://rajeshphy.github.io/economic-news/2026/11/28/economy-brief.html",
-        "title": "Equity markets, rbi and rates, and inflation and macro data for India market awareness",
+        "date": "2026-11-29",
+        "url": "https://rajeshphy.github.io/economic-news/2026/11/29/economy-brief.html",
+        "title": "Rbi and rates and equity markets for India market awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/economic-news/",
@@ -133,18 +133,18 @@
       "static_link": true
     },
     "phy": {
-      "date": "2026-11-29",
-      "url": "https://rajeshphy.github.io/physics-news/2026/11/29/physics-brief.html",
-      "title": "Space science, nuclear and plasma physics, astronomy, and materials physics for physics students",
+      "date": "2026-11-30",
+      "url": "https://rajeshphy.github.io/physics-news/2026/11/30/physics-brief.html",
+      "title": "Space science and quantum research for physics students",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/physics-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-11-29",
-        "url": "https://rajeshphy.github.io/physics-news/2026/11/29/physics-brief.html",
-        "title": "Space science, nuclear and plasma physics, astronomy, and materials physics for physics students",
+        "date": "2026-11-30",
+        "url": "https://rajeshphy.github.io/physics-news/2026/11/30/physics-brief.html",
+        "title": "Space science and quantum research for physics students",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/physics-news/",
@@ -152,9 +152,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-11-28",
-        "url": "https://rajeshphy.github.io/physics-news/2026/11/28/physics-brief.html",
-        "title": "Space science, quantum research, and nuclear and plasma physics for physics students",
+        "date": "2026-11-29",
+        "url": "https://rajeshphy.github.io/physics-news/2026/11/29/physics-brief.html",
+        "title": "Particle physics and quantum research for physics students",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/physics-news/",
