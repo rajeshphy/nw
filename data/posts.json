@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T02:18:21.437441+05:30",
+  "generated_at": "2026-12-04T15:58:57.511870+05:30",
   "sources": {
     "pib": {
       "date": "2026-12-04",
@@ -34,7 +34,7 @@
     "dmk": {
       "date": "2026-12-04",
       "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/04/dumka-brief.html",
-      "title": "Road accidents, infrastructure, and governance from Dumka and Jharkhand",
+      "title": "Road accidents, court updates, weather alerts, and governance from Dumka and Jharkhand",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
@@ -43,7 +43,7 @@
       "today": {
         "date": "2026-12-04",
         "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/04/dumka-brief.html",
-        "title": "Road accidents, infrastructure, and governance from Dumka and Jharkhand",
+        "title": "Road accidents, court updates, weather alerts, and governance from Dumka and Jharkhand",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
@@ -64,7 +64,7 @@
     "pol": {
       "date": "2026-12-04",
       "url": "https://rajeshphy.github.io/political-news/2026/12/04/political-brief.html",
-      "title": "Parliament clears the Women’s Reservation and Delimitation Bill, marking a major legislative shift as the focus turns to state ratification and upcoming polls",
+      "title": "Parliament clears major bills on seat expansion and women's quotas, sparking national debate on representation, federalism, and political strategy",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/political-news/",
@@ -73,7 +73,7 @@
       "today": {
         "date": "2026-12-04",
         "url": "https://rajeshphy.github.io/political-news/2026/12/04/political-brief.html",
-        "title": "Parliament clears the Women’s Reservation and Delimitation Bill, marking a major legislative shift as the focus turns to state ratification and upcoming polls",
+        "title": "Parliament clears major bills on seat expansion and women's quotas, sparking national debate on representation, federalism, and political strategy",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/political-news/",
@@ -94,7 +94,7 @@
     "eco": {
       "date": "2026-12-04",
       "url": "https://rajeshphy.github.io/economic-news/2026/12/04/economy-brief.html",
-      "title": "Rbi and rates and equity markets for India market awareness",
+      "title": "Rbi and rates for India market awareness",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/economic-news/",
@@ -103,7 +103,7 @@
       "today": {
         "date": "2026-12-04",
         "url": "https://rajeshphy.github.io/economic-news/2026/12/04/economy-brief.html",
-        "title": "Rbi and rates and equity markets for India market awareness",
+        "title": "Rbi and rates for India market awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/economic-news/",
@@ -133,28 +133,28 @@
       "static_link": true
     },
     "phy": {
-      "date": "2026-12-03",
-      "url": "https://rajeshphy.github.io/physics-news/2026/12/03/physics-brief.html",
-      "title": "Space science, research policy, particle physics, and quantum research for physics students",
+      "date": "2026-12-04",
+      "url": "https://rajeshphy.github.io/physics-news/2026/12/04/physics-brief.html",
+      "title": "Space science, quantum research, and particle physics for physics students",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/physics-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": null,
-        "url": null,
-        "title": null,
-        "method": null,
+        "date": "2026-12-04",
+        "url": "https://rajeshphy.github.io/physics-news/2026/12/04/physics-brief.html",
+        "title": "Space science, quantum research, and particle physics for physics students",
+        "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/physics-news/",
-        "error": "git: RuntimeError: No dated Markdown posts found in docs/_posts",
+        "error": null,
         "stale": false
       },
       "yesterday": {
         "date": "2026-12-03",
         "url": "https://rajeshphy.github.io/physics-news/2026/12/03/physics-brief.html",
-        "title": "Space science, research policy, particle physics, and quantum research for physics students",
+        "title": "Quantum research, nuclear and plasma physics, and materials physics for physics students",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/physics-news/",
