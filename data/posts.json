@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T05:10:14.412868+05:30",
+  "generated_at": "2026-12-21T05:33:07.794739+05:30",
   "sources": {
     "pib": {
-      "date": "2026-12-20",
-      "url": "https://rajeshphy.github.io/pib/2026/12/20/pib-digest.html",
+      "date": "2026-12-21",
+      "url": "https://rajeshphy.github.io/pib/2026/12/21/pib-digest.html",
       "title": "PIB Regional Updates",
       "method": "published_archive",
       "source_file": null,
@@ -11,8 +11,8 @@
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-12-20",
-        "url": "https://rajeshphy.github.io/pib/2026/12/20/pib-digest.html",
+        "date": "2026-12-21",
+        "url": "https://rajeshphy.github.io/pib/2026/12/21/pib-digest.html",
         "title": "PIB Regional Updates",
         "method": "published_archive",
         "source_file": null,
@@ -21,8 +21,8 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-19",
-        "url": "https://rajeshphy.github.io/pib/2026/12/19/pib-digest.html",
+        "date": "2026-12-20",
+        "url": "https://rajeshphy.github.io/pib/2026/12/20/pib-digest.html",
         "title": "PIB Regional Updates",
         "method": "published_archive",
         "source_file": null,
@@ -32,15 +32,25 @@
       }
     },
     "dmk": {
-      "date": "2026-12-20",
-      "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/20/dumka-brief.html",
-      "title": "Infrastructure and local administration from Dumka and Jharkhand",
+      "date": "2026-12-21",
+      "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/21/dumka-brief.html",
+      "title": "Weather alerts from Dumka and Jharkhand",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
       "error": null,
       "stale": false,
       "today": {
+        "date": "2026-12-21",
+        "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/21/dumka-brief.html",
+        "title": "Weather alerts from Dumka and Jharkhand",
+        "method": "published_archive",
+        "source_file": null,
+        "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
+        "error": null,
+        "stale": false
+      },
+      "yesterday": {
         "date": "2026-12-20",
         "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/20/dumka-brief.html",
         "title": "Infrastructure and local administration from Dumka and Jharkhand",
@@ -49,31 +59,21 @@
         "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
         "error": null,
         "stale": false
-      },
-      "yesterday": {
-        "date": "2026-12-19",
-        "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/19/dumka-brief.html",
-        "title": "Local administration and education from Dumka and Jharkhand",
-        "method": "published_archive",
-        "source_file": null,
-        "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
-        "error": null,
-        "stale": false
       }
     },
     "pol": {
-      "date": "2026-12-20",
-      "url": "https://rajeshphy.github.io/political-news/2026/12/20/political-brief.html",
-      "title": "Political parties prepare for the Winter Session as the BJP focuses on organizational restructuring and electoral strategy for upcoming state polls",
+      "date": "2026-12-21",
+      "url": "https://rajeshphy.github.io/political-news/2026/12/21/political-brief.html",
+      "title": "Parliament’s shortest Winter Session opens with legislative hurdles, while the BJP focuses on long-term governance goals and internal party restructuring",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/political-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-12-20",
-        "url": "https://rajeshphy.github.io/political-news/2026/12/20/political-brief.html",
-        "title": "Political parties prepare for the Winter Session as the BJP focuses on organizational restructuring and electoral strategy for upcoming state polls",
+        "date": "2026-12-21",
+        "url": "https://rajeshphy.github.io/political-news/2026/12/21/political-brief.html",
+        "title": "Parliament’s shortest Winter Session opens with legislative hurdles, while the BJP focuses on long-term governance goals and internal party restructuring",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/political-news/",
@@ -81,9 +81,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-19",
-        "url": "https://rajeshphy.github.io/political-news/2026/12/19/political-brief.html",
-        "title": "Opposition leaders challenge the government on parliamentary conduct and tribal rights while the BJP convenes its National Executive to finalize poll strategies",
+        "date": "2026-12-20",
+        "url": "https://rajeshphy.github.io/political-news/2026/12/20/political-brief.html",
+        "title": "Parties prepare for the Winter Session as the government readies GST reforms, while political friction intensifies over cabinet appointments and election con...",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/political-news/",
@@ -92,18 +92,18 @@
       }
     },
     "eco": {
-      "date": "2026-12-20",
-      "url": "https://rajeshphy.github.io/economic-news/2026/12/20/economy-brief.html",
-      "title": "Equity markets and RBI and rates for India market awareness",
+      "date": "2026-12-21",
+      "url": "https://rajeshphy.github.io/economic-news/2026/12/21/economy-brief.html",
+      "title": "Equity markets, inflation and macro data, and global cues for India market awareness",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/economic-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-12-20",
-        "url": "https://rajeshphy.github.io/economic-news/2026/12/20/economy-brief.html",
-        "title": "Equity markets and RBI and rates for India market awareness",
+        "date": "2026-12-21",
+        "url": "https://rajeshphy.github.io/economic-news/2026/12/21/economy-brief.html",
+        "title": "Equity markets, inflation and macro data, and global cues for India market awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/economic-news/",
@@ -111,9 +111,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-19",
-        "url": "https://rajeshphy.github.io/economic-news/2026/12/19/economy-brief.html",
-        "title": "Equity markets, rbi and rates, and commodities and currency for India market awareness",
+        "date": "2026-12-20",
+        "url": "https://rajeshphy.github.io/economic-news/2026/12/20/economy-brief.html",
+        "title": "Inflation and macro data, equity markets, and RBI and rates for India market awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/economic-news/",
@@ -133,18 +133,18 @@
       "static_link": true
     },
     "phy": {
-      "date": "2026-12-20",
-      "url": "https://rajeshphy.github.io/physics-news/2026/12/20/physics-brief.html",
-      "title": "Quantum research, astronomy, particle physics, and materials physics for physics students",
+      "date": "2026-12-21",
+      "url": "https://rajeshphy.github.io/physics-news/2026/12/21/physics-brief.html",
+      "title": "Materials physics and quantum research for physics students",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/physics-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-12-20",
-        "url": "https://rajeshphy.github.io/physics-news/2026/12/20/physics-brief.html",
-        "title": "Quantum research, astronomy, particle physics, and materials physics for physics students",
+        "date": "2026-12-21",
+        "url": "https://rajeshphy.github.io/physics-news/2026/12/21/physics-brief.html",
+        "title": "Materials physics and quantum research for physics students",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/physics-news/",
@@ -152,9 +152,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-19",
-        "url": "https://rajeshphy.github.io/physics-news/2026/12/19/physics-brief.html",
-        "title": "Space science, quantum research, particle physics, and materials physics for physics students",
+        "date": "2026-12-20",
+        "url": "https://rajeshphy.github.io/physics-news/2026/12/20/physics-brief.html",
+        "title": "Quantum research, astronomy, particle physics, and materials physics for physics students",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/physics-news/",
