@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T06:16:29.285400+05:30",
+  "generated_at": "2026-12-27T05:46:25.099039+05:30",
   "sources": {
     "pib": {
-      "date": "2026-12-26",
-      "url": "https://rajeshphy.github.io/pib/2026/12/26/pib-digest.html",
+      "date": "2026-12-27",
+      "url": "https://rajeshphy.github.io/pib/2026/12/27/pib-digest.html",
       "title": "PIB Regional Updates",
       "method": "published_archive",
       "source_file": null,
@@ -11,8 +11,8 @@
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-12-26",
-        "url": "https://rajeshphy.github.io/pib/2026/12/26/pib-digest.html",
+        "date": "2026-12-27",
+        "url": "https://rajeshphy.github.io/pib/2026/12/27/pib-digest.html",
         "title": "PIB Regional Updates",
         "method": "published_archive",
         "source_file": null,
@@ -21,8 +21,8 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-25",
-        "url": "https://rajeshphy.github.io/pib/2026/12/25/pib-digest.html",
+        "date": "2026-12-26",
+        "url": "https://rajeshphy.github.io/pib/2026/12/26/pib-digest.html",
         "title": "PIB Regional Updates",
         "method": "published_archive",
         "source_file": null,
@@ -32,18 +32,18 @@
       }
     },
     "dmk": {
-      "date": "2026-12-26",
-      "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/26/dumka-brief.html",
-      "title": "Governance, weather alerts, and education from Dumka and Jharkhand",
+      "date": "2026-12-27",
+      "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/27/dumka-brief.html",
+      "title": "Education from Dumka and Jharkhand",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-12-26",
-        "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/26/dumka-brief.html",
-        "title": "Governance, weather alerts, and education from Dumka and Jharkhand",
+        "date": "2026-12-27",
+        "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/27/dumka-brief.html",
+        "title": "Education from Dumka and Jharkhand",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
@@ -51,29 +51,29 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-25",
-        "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/25/dumka-brief.html",
-        "title": "Court updates, local administration, education, and road accidents from Dumka and Jharkhand",
-        "method": "published_archive",
+        "date": null,
+        "url": null,
+        "title": null,
+        "method": null,
         "source_file": null,
         "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
-        "error": null,
+        "error": "No post URL found for 2026-12-26.",
         "stale": false
       }
     },
     "pol": {
-      "date": "2026-12-26",
-      "url": "https://rajeshphy.github.io/political-news/2026/12/26/political-brief.html",
-      "title": "EAM Jaishankar outlines India's global strategy in Parliament as political leaders navigate internal bloc dynamics and constitutional reforms",
+      "date": "2026-12-27",
+      "url": "https://rajeshphy.github.io/political-news/2026/12/27/political-brief.html",
+      "title": "Parliament faces scrutiny over data privacy, while debates intensify regarding upcoming delimitation, population policy, and opposition legislative conduct",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/political-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-12-26",
-        "url": "https://rajeshphy.github.io/political-news/2026/12/26/political-brief.html",
-        "title": "EAM Jaishankar outlines India's global strategy in Parliament as political leaders navigate internal bloc dynamics and constitutional reforms",
+        "date": "2026-12-27",
+        "url": "https://rajeshphy.github.io/political-news/2026/12/27/political-brief.html",
+        "title": "Parliament faces scrutiny over data privacy, while debates intensify regarding upcoming delimitation, population policy, and opposition legislative conduct",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/political-news/",
@@ -81,9 +81,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-25",
-        "url": "https://rajeshphy.github.io/political-news/2026/12/25/political-brief.html",
-        "title": "Lok Sabha clears major GST amendments to ease compliance, while Parliament sees record-breaking private member bill introductions and ongoing political debates",
+        "date": "2026-12-26",
+        "url": "https://rajeshphy.github.io/political-news/2026/12/26/political-brief.html",
+        "title": "Parliament addresses legislative records and citizenship data while the BJP-SAD alliance secures a majority in the Chandigarh municipal elections",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/political-news/",
@@ -92,18 +92,18 @@
       }
     },
     "eco": {
-      "date": "2026-12-26",
-      "url": "https://rajeshphy.github.io/economic-news/2026/12/26/economy-brief.html",
-      "title": "Rbi and rates and equity markets for India market awareness",
+      "date": "2026-12-27",
+      "url": "https://rajeshphy.github.io/economic-news/2026/12/27/economy-brief.html",
+      "title": "Equity markets, inflation and macro data, rbi and rates, and commodities and currency for India market awareness",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/economic-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-12-26",
-        "url": "https://rajeshphy.github.io/economic-news/2026/12/26/economy-brief.html",
-        "title": "Rbi and rates and equity markets for India market awareness",
+        "date": "2026-12-27",
+        "url": "https://rajeshphy.github.io/economic-news/2026/12/27/economy-brief.html",
+        "title": "Equity markets, inflation and macro data, rbi and rates, and commodities and currency for India market awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/economic-news/",
@@ -111,9 +111,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-25",
-        "url": "https://rajeshphy.github.io/economic-news/2026/12/25/economy-brief.html",
-        "title": "Equity markets, inflation and macro data, and commodities and currency for India market awareness",
+        "date": "2026-12-26",
+        "url": "https://rajeshphy.github.io/economic-news/2026/12/26/economy-brief.html",
+        "title": "Equity markets and RBI and rates for India market awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/economic-news/",
@@ -133,8 +133,8 @@
       "static_link": true
     },
     "phy": {
-      "date": "2026-12-26",
-      "url": "https://rajeshphy.github.io/physics-news/2026/12/26/physics-brief.html",
+      "date": "2026-12-27",
+      "url": "https://rajeshphy.github.io/physics-news/2026/12/27/physics-brief.html",
       "title": "Space science for physics students and research awareness",
       "method": "published_archive",
       "source_file": null,
@@ -142,8 +142,8 @@
       "error": null,
       "stale": false,
       "today": {
-        "date": "2026-12-26",
-        "url": "https://rajeshphy.github.io/physics-news/2026/12/26/physics-brief.html",
+        "date": "2026-12-27",
+        "url": "https://rajeshphy.github.io/physics-news/2026/12/27/physics-brief.html",
         "title": "Space science for physics students and research awareness",
         "method": "published_archive",
         "source_file": null,
@@ -152,9 +152,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-25",
-        "url": "https://rajeshphy.github.io/physics-news/2026/12/25/physics-brief.html",
-        "title": "Quantum research and space science for physics students",
+        "date": "2026-12-26",
+        "url": "https://rajeshphy.github.io/physics-news/2026/12/26/physics-brief.html",
+        "title": "Space science for physics students and research awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/physics-news/",
