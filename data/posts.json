@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T07:15:31.098398+05:30",
+  "generated_at": "2027-01-02T07:16:17.142150+05:30",
   "sources": {
     "pib": {
-      "date": "2027-01-01",
-      "url": "https://rajeshphy.github.io/pib/2027/01/01/pib-digest.html",
+      "date": "2027-01-02",
+      "url": "https://rajeshphy.github.io/pib/2027/01/02/pib-digest.html",
       "title": "PIB Regional Updates",
       "method": "published_archive",
       "source_file": null,
@@ -11,8 +11,8 @@
       "error": null,
       "stale": false,
       "today": {
-        "date": "2027-01-01",
-        "url": "https://rajeshphy.github.io/pib/2027/01/01/pib-digest.html",
+        "date": "2027-01-02",
+        "url": "https://rajeshphy.github.io/pib/2027/01/02/pib-digest.html",
         "title": "PIB Regional Updates",
         "method": "published_archive",
         "source_file": null,
@@ -21,8 +21,8 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-31",
-        "url": "https://rajeshphy.github.io/pib/2026/12/31/pib-digest.html",
+        "date": "2027-01-01",
+        "url": "https://rajeshphy.github.io/pib/2027/01/01/pib-digest.html",
         "title": "PIB Regional Updates",
         "method": "published_archive",
         "source_file": null,
@@ -32,18 +32,18 @@
       }
     },
     "dmk": {
-      "date": "2027-01-01",
-      "url": "https://rajeshphy.github.io/dumka-jhar-news/2027/01/01/dumka-brief.html",
-      "title": "Health services and weather alerts from Dumka and Jharkhand",
+      "date": "2027-01-02",
+      "url": "https://rajeshphy.github.io/dumka-jhar-news/2027/01/02/dumka-brief.html",
+      "title": "Daily Dumka and Jharkhand news updates",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2027-01-01",
-        "url": "https://rajeshphy.github.io/dumka-jhar-news/2027/01/01/dumka-brief.html",
-        "title": "Health services and weather alerts from Dumka and Jharkhand",
+        "date": "2027-01-02",
+        "url": "https://rajeshphy.github.io/dumka-jhar-news/2027/01/02/dumka-brief.html",
+        "title": "Daily Dumka and Jharkhand news updates",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
@@ -51,9 +51,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-31",
-        "url": "https://rajeshphy.github.io/dumka-jhar-news/2026/12/31/dumka-brief.html",
-        "title": "Road accidents, infrastructure, and local administration from Dumka and Jharkhand",
+        "date": "2027-01-01",
+        "url": "https://rajeshphy.github.io/dumka-jhar-news/2027/01/01/dumka-brief.html",
+        "title": "Health services from Dumka and Jharkhand",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/dumka-jhar-news/",
@@ -62,18 +62,18 @@
       }
     },
     "pol": {
-      "date": "2027-01-01",
-      "url": "https://rajeshphy.github.io/political-news/2027/01/01/political-brief.html",
-      "title": "Parliament concludes its Winter Session as political parties navigate shifting funding landscapes and regional strategic planning for the year ahead",
+      "date": "2027-01-02",
+      "url": "https://rajeshphy.github.io/political-news/2027/01/02/political-brief.html",
+      "title": "The Centre initiates the national delimitation process while the opposition bloc undergoes a strategic transition in early 2027",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/political-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2027-01-01",
-        "url": "https://rajeshphy.github.io/political-news/2027/01/01/political-brief.html",
-        "title": "Parliament concludes its Winter Session as political parties navigate shifting funding landscapes and regional strategic planning for the year ahead",
+        "date": "2027-01-02",
+        "url": "https://rajeshphy.github.io/political-news/2027/01/02/political-brief.html",
+        "title": "The Centre initiates the national delimitation process while the opposition bloc undergoes a strategic transition in early 2027",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/political-news/",
@@ -81,9 +81,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-31",
-        "url": "https://rajeshphy.github.io/political-news/2026/12/31/political-brief.html",
-        "title": "The Centre has formed a Delimitation Commission to redraw constituencies for 2029, while Parliament concluded its winter session with high productivity",
+        "date": "2027-01-01",
+        "url": "https://rajeshphy.github.io/political-news/2027/01/01/political-brief.html",
+        "title": "The Delimitation Commission begins work, the Delhi government initiates a UCC panel, and economic growth projections remain strong for the new year",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/political-news/",
@@ -92,18 +92,18 @@
       }
     },
     "eco": {
-      "date": "2027-01-01",
-      "url": "https://rajeshphy.github.io/economic-news/2027/01/01/economy-brief.html",
-      "title": "Rbi and rates, corporate earnings, inflation and macro data, and equity markets for India market awareness",
+      "date": "2027-01-02",
+      "url": "https://rajeshphy.github.io/economic-news/2027/01/02/economy-brief.html",
+      "title": "Equity markets and RBI and rates for India market awareness",
       "method": "published_archive",
       "source_file": null,
       "archive": "https://rajeshphy.github.io/economic-news/",
       "error": null,
       "stale": false,
       "today": {
-        "date": "2027-01-01",
-        "url": "https://rajeshphy.github.io/economic-news/2027/01/01/economy-brief.html",
-        "title": "Rbi and rates, corporate earnings, inflation and macro data, and equity markets for India market awareness",
+        "date": "2027-01-02",
+        "url": "https://rajeshphy.github.io/economic-news/2027/01/02/economy-brief.html",
+        "title": "Equity markets and RBI and rates for India market awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/economic-news/",
@@ -111,9 +111,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-31",
-        "url": "https://rajeshphy.github.io/economic-news/2026/12/31/economy-brief.html",
-        "title": "Rbi and rates, equity markets, corporate earnings, and commodities and currency for India market awareness",
+        "date": "2027-01-01",
+        "url": "https://rajeshphy.github.io/economic-news/2027/01/01/economy-brief.html",
+        "title": "Equity markets, rbi and rates, commodities and currency, and inflation and macro data for India market awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/economic-news/",
@@ -133,8 +133,8 @@
       "static_link": true
     },
     "phy": {
-      "date": "2027-01-01",
-      "url": "https://rajeshphy.github.io/physics-news/2027/01/01/physics-brief.html",
+      "date": "2027-01-02",
+      "url": "https://rajeshphy.github.io/physics-news/2027/01/02/physics-brief.html",
       "title": "Space science and quantum research for physics students",
       "method": "published_archive",
       "source_file": null,
@@ -142,8 +142,8 @@
       "error": null,
       "stale": false,
       "today": {
-        "date": "2027-01-01",
-        "url": "https://rajeshphy.github.io/physics-news/2027/01/01/physics-brief.html",
+        "date": "2027-01-02",
+        "url": "https://rajeshphy.github.io/physics-news/2027/01/02/physics-brief.html",
         "title": "Space science and quantum research for physics students",
         "method": "published_archive",
         "source_file": null,
@@ -152,9 +152,9 @@
         "stale": false
       },
       "yesterday": {
-        "date": "2026-12-31",
-        "url": "https://rajeshphy.github.io/physics-news/2026/12/31/physics-brief.html",
-        "title": "Nuclear and plasma physics for physics students and research awareness",
+        "date": "2027-01-01",
+        "url": "https://rajeshphy.github.io/physics-news/2027/01/01/physics-brief.html",
+        "title": "Space science for physics students and research awareness",
         "method": "published_archive",
         "source_file": null,
         "archive": "https://rajeshphy.github.io/physics-news/",
